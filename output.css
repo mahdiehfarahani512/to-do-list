@@ -8,6 +8,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-gray-500: oklch(55.1% 0.027 264.364);
+    --color-gray-600: oklch(44.6% 0.03 256.802);
     --color-white: #fff;
     --spacing: 0.25rem;
     --font-weight-bold: 700;
@@ -188,6 +189,9 @@
   .items-center {
     align-items: center;
   }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .border-1 {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -204,8 +208,17 @@
   .bg-white {
     background-color: var(--color-white);
   }
+  .px-\[20px\] {
+    padding-inline: 20px;
+  }
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
+  }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
+  }
+  .py-\[10px\] {
+    padding-block: 10px;
   }
   .text-\[40px\] {
     font-size: 40px;
@@ -217,10 +230,16 @@
   .text-white {
     color: var(--color-white);
   }
+  .placeholder\:text-gray-600 {
+    &::placeholder {
+      color: var(--color-gray-600);
+    }
+  }
 }
 li {
   border-bottom: 1px solid gray;
   padding: 16px;
+  margin-top: 17px;
 }
 @property --tw-border-style {
   syntax: "*";

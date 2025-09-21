@@ -1,6 +1,8 @@
 @import "tailwindcss";
+
 li{
     border-bottom: 1px solid gray; 
     padding: 16px;
+    margin-top: 17px;
 
 }
